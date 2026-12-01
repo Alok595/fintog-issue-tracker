@@ -199,7 +199,15 @@ export default function HomePage() {
             <Loader2 className="h-6 w-6 animate-spin text-indigo-500" />
           </div>
         ) : section === "done" ? (
-          <DoneDateGroups tasks={tasks} />
+          <DoneDateGroups
+            tasks={tasks}
+            canDelete={
+              session.user.role === "sir" || session.user.role === "tester"
+            }
+            onRefresh={() =>
+              fetchTasks(section, mineTab, selectedCompany._id, feedTab)
+            }
+          />
         ) : section === "team" ? (
           <TeamManager members={developers} onRefresh={fetchDevelopers} />
         ) : (
