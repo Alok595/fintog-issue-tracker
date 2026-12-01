@@ -135,7 +135,7 @@
   function ensureButtonMounted() {
     if (!chrome.runtime?.id) return;
     if (isHidden) return;
-    if (window.location.origin === "http://localhost:3000") return;
+    if (window.location.origin === "https://fintogissuetracker.vercel.app") return;
     if (document.getElementById("managetwp-ext-btn")) return;
     const mountTarget = document.body || document.documentElement;
     if (mountTarget) {

@@ -1,4 +1,4 @@
-const SERVER_URL = "http://localhost:3000";
+const SERVER_URL = "https://fintogissuetracker.vercel.app";
 
 function isScriptableUrl(url) {
   if (!url || !url.startsWith("http")) return false;
